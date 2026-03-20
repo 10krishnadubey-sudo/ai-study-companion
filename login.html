@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+       <head>
+         <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI Study Companion - personalized study plans, AI chatbot assistance, and productivity tools for students.">
+    <title>AI-Study Companion</title>
+    <!-- Google Fonts preconnect and import -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+       </head>
+    <body>
+        <div class="background">
+            <div class="login">
+                
+<form>
+        <h2>Login</h2>
+    <input type="email" placeholder="Email" >
+    <br>
+    <input type="password" placeholder="Password">
+    <br>
+    <button type="submit">Login</button>
+                    <p class="signup-text">
+        Don't have an account?
+        <a href="signup.html">Sign up</a>
+    </p>
+</form>
+        </div>
+        </div>
+    </body>
+        <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyBOgE8Ha0MsY41qHnY1XtsV2zBXt2-UvIw",
+    authDomain: "ai-companion-login-page.firebaseapp.com",
+    projectId: "ai-companion-login-page",
+    storageBucket: "ai-companion-login-page.firebasestorage.app",
+    messagingSenderId: "714164320713",
+    appId: "1:714164320713:web:f44ac1a041ace9e25b1018",
+    measurementId: "G-H6P890RJ1T"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+</html>
